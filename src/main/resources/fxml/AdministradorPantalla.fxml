@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="500" prefWidth="700" spacing="20"
+      xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Controller.AdministradorPantallaController">
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20"/>
+    </padding>
+    <children>
+        <Label fx:id="lblBienvenida" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+        <AnchorPane prefHeight="420" prefWidth="660">
+            <children>
+                <!-- Tabla -->
+                <TableView fx:id="tabla" layoutX="220" layoutY="0" prefHeight="300" prefWidth="420">
+                    <columns>
+                        <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                        <TableColumn fx:id="colNombre" text="Nombre" prefWidth="150"/>
+                        <TableColumn fx:id="colPrecio" text="Precio" prefWidth="100"/>
+                        <TableColumn fx:id="colStock" text="Stock" prefWidth="100"/>
+                    </columns>
+                </TableView>
+
+                <!-- Formulario izquierda -->
+                <Label layoutX="14" layoutY="0" text="Nombre"/>
+                <TextField fx:id="nombreText" layoutX="14" layoutY="25"/>
+
+                <Label layoutX="14" layoutY="80" text="Precio"/>
+                <TextField fx:id="precioText" layoutX="14" layoutY="105"/>
+
+                <Label layoutX="14" layoutY="160" text="Stock"/>
+                <TextField fx:id="stockText" layoutX="14" layoutY="185"/>
+
+                <!-- Botones -->
+                <Button layoutX="14" layoutY="240" prefWidth="180" text="Agregar" onAction="#agregar"/>
+                <Button layoutX="220" layoutY="320" prefWidth="200" text="Modificar" onAction="#modificar"/>
+                <Button layoutX="440" layoutY="320" prefWidth="200" text="Eliminar" onAction="#eliminar"/>
+                <Button layoutX="14" layoutY="290" prefWidth="180" text="Limpiar" onAction="#limpiar"/>
+            </children>
+        </AnchorPane>
+    </children>
+</VBox>
